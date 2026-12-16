@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="올덴디자인(OLDEN INTERIOR) — 집과 매장의 인테리어를 설계하고 시공합니다. 상담 문의 010-4871-2199">
+<meta property="og:title" content="올덴디자인 | OLDEN INTERIOR">
+<meta property="og:description" content="집과 매장의 인테리어 설계·시공. 전화·문자 상담 010-4871-2199">
+<meta property="og:type" content="website">
+<title>올덴디자인 | OLDEN INTERIOR</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Noto+Sans+KR:wght@300;400;500&family=Noto+Serif+KR:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme: light;
+  --bg:#FFFFFF; --ivory:#F7F3EC; --sand:#EDE5D8; --ink:#1B1A19; --muted:#746C63; --line:#E8E1D5;
+  --gold:#A8895C; --black:#0B0B0B; --btn:#1B1A19; --btn-ink:#FFFFFF;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    color-scheme: dark;
+    --bg:#131211; --ivory:#1B1917; --sand:#24211E; --ink:#F4F0E8; --muted:#A9A196; --line:#2E2A26;
+    --gold:#C4A672; --btn:#F4F0E8; --btn-ink:#131211;
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme: dark;
+  --bg:#131211; --ivory:#1B1917; --sand:#24211E; --ink:#F4F0E8; --muted:#A9A196; --line:#2E2A26;
+  --gold:#C4A672; --btn:#F4F0E8; --btn-ink:#131211;
+}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans KR",system-ui,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;font-weight:300;line-height:1.85;font-size:16px;word-break:keep-all;-webkit-text-size-adjust:100%}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.wrap{max-width:900px;margin:0 auto;padding:0 26px}
+.en{font-family:"Cormorant Garamond","Noto Serif KR",Georgia,serif}
+
+/* 상단: 로고 워드마크 */
+header.top{background:var(--bg);border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:18px;padding-bottom:18px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo .mk{font-family:"Cormorant Garamond",serif;font-size:36px;line-height:1;font-weight:400}
+.logo .wm{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:14px;letter-spacing:.3em;white-space:nowrap}
+.top a.tel{font-size:13px;letter-spacing:.06em;text-decoration:none;color:var(--ink);border:1px solid var(--gold);padding:8px 16px}
+
+/* 첫 화면: 로고 락업 */
+.hero{padding:84px 0 96px;text-align:center;background:linear-gradient(180deg,var(--bg) 0%,var(--ivory) 100%)}
+.lockup{display:inline-flex;flex-direction:column;align-items:center}
+.lockup .mk{font-family:"Cormorant Garamond",serif;font-weight:400;font-size:clamp(110px,28vw,150px);line-height:.95}
+.lockup .nm{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:clamp(18px,5vw,27px);letter-spacing:.34em;padding-left:.34em;margin-top:14px}
+.lockup .sb{display:flex;align-items:center;gap:14px;margin-top:12px;font-family:"Cormorant Garamond",serif;font-size:11px;letter-spacing:.34em;color:var(--muted)}
+.lockup .sb i{display:block;width:36px;height:1px;background:var(--gold)}
+.hero h1{font-family:"Noto Serif KR",serif;font-weight:300;font-size:clamp(24px,5.6vw,38px);line-height:1.55;margin:56px 0 24px;letter-spacing:.02em}
+.hero p{max-width:30em;margin:0 auto 40px;color:var(--muted)}
+.btns{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.btn{display:inline-block;padding:15px 34px;text-decoration:none;font-weight:400;letter-spacing:.06em;border:1px solid var(--btn);font-size:15px}
+.btn.primary{background:var(--btn);color:var(--btn-ink)}
+.btn.ghost{color:var(--ink);border-color:var(--gold)}
+
+section{padding:84px 0}
+.s-white{background:var(--bg)}
+.s-ivory{background:var(--ivory)}
+.s-sand{background:var(--sand)}
+h2{font-family:"Noto Serif KR",serif;font-weight:400;font-size:clamp(23px,5vw,31px);line-height:1.5;margin:0 0 20px;letter-spacing:.02em}
+.lead{max-width:34em;color:var(--muted);margin:0}
+
+.services{display:grid;gap:18px;margin-top:44px}
+@media(min-width:720px){.services{grid-template-columns:repeat(3,1fr);gap:22px}}
+.services>div{background:var(--bg);padding:30px 26px 32px;border-top:2px solid var(--gold)}
+.services h3{font-family:"Noto Serif KR",serif;font-weight:400;font-size:19px;margin:0 0 12px}
+.services p{margin:0;color:var(--muted);font-size:15px}
+
+.steps{margin:40px 0 0;padding:0;list-style:none;counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:52px 1fr;gap:4px 14px;padding:22px 0;border-bottom:1px solid var(--line)}
+.steps li:first-child{border-top:1px solid var(--line)}
+.steps li::before{content:counter(s);grid-row:span 2;font-family:"Cormorant Garamond",serif;font-weight:400;font-size:34px;color:var(--gold);line-height:1.1}
+.steps b{font-weight:500;font-size:17px}
+.steps span{color:var(--muted);font-size:15px}
+
+.contact dl{margin:36px 0;display:grid;grid-template-columns:auto 1fr;gap:12px 28px}
+.contact dt{color:var(--muted)}
+.contact dd{margin:0}
+.contact dd a{text-decoration:none;border-bottom:1px solid var(--gold)}
+.contact .btns{justify-content:flex-start}
+
+[hidden]{display:none!important}
+.cases{display:grid;gap:22px;margin-top:40px}
+@media(min-width:640px){.cases{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:900px){.cases{grid-template-columns:repeat(3,1fr)}}
+.case{position:relative;background:var(--ivory)}
+.case .open{display:block;width:100%;text-align:left;background:none;border:0;padding:0;color:inherit;font:inherit;cursor:pointer}
+.case .thumb{aspect-ratio:4/3;background:var(--sand);overflow:hidden}
+.case .thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.case .cbody{padding:16px 18px 20px;border-top:2px solid var(--gold)}
+.case h3{font-family:"Noto Serif KR",serif;font-weight:400;font-size:18px;margin:0 0 6px}
+.case p{margin:0;color:var(--muted);font-size:14px}
+.case .del{position:absolute;top:10px;right:10px;background:var(--bg);border:1px solid var(--line);color:var(--ink);padding:6px 12px;font:inherit;font-size:13px;cursor:pointer}
+#admin:not(:empty){margin-top:48px;padding:26px 22px;background:var(--ivory);border:1px solid var(--line)}
+#admin h3{font-family:"Noto Serif KR",serif;font-weight:400;font-size:18px;margin:0 0 6px}
+#admin .note{margin:0 0 18px;color:var(--muted);font-size:14px}
+#admin label{display:block;margin:14px 0 6px;font-size:14px}
+#admin input[type=text],#admin textarea{width:100%;padding:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:inherit;font-size:16px;border-radius:0}
+#admin textarea{min-height:84px;resize:vertical}
+#admin input[type=file]{font:inherit;font-size:15px;max-width:100%}
+#admin button[type=submit]{margin-top:20px;cursor:pointer;font:inherit}
+#admin .status{margin:14px 0 0;font-size:14px;color:var(--muted)}
+.viewer{position:fixed;inset:0;z-index:20;background:rgba(11,11,11,.94);overflow-y:auto;padding:calc(18px + env(safe-area-inset-top,0px)) 18px calc(30px + env(safe-area-inset-bottom,0px))}
+.viewer .vclose{position:sticky;top:0;float:right;z-index:2;background:#fff;color:#111;border:0;padding:9px 18px;font:inherit;font-size:14px;cursor:pointer}
+.vbody{max-width:760px;margin:0 auto;clear:both;color:#fff}
+.vbody h3{font-family:"Noto Serif KR",serif;font-weight:400;font-size:22px;margin:10px 0 8px}
+.vbody p{margin:0 0 22px;color:#CFC9BE;font-size:15px}
+.vbody img{display:block;width:100%;height:auto;margin:0 0 14px}
+footer .biz{margin:34px 0 0;color:#A9A196;font-size:13px;line-height:1.9;letter-spacing:.03em}
+footer small{margin-top:18px}
+.hr{display:flex;align-items:center;gap:18px}
+.navlink{font-size:13px;letter-spacing:.06em;text-decoration:none;color:var(--muted)}
+@media(max-width:420px){.navlink{display:none}}
+.s-black{background:#0B0B0B;color:#F4F0E8}
+.s-black .lead{color:#A9A196}
+.badge{margin:22px 0 0;padding:12px 14px;border:1px dashed #C4A672;color:#C4A672;font-size:14px}
+.est{display:grid;gap:22px;margin-top:36px}
+@media(min-width:900px){.est{grid-template-columns:1.25fr 1fr;align-items:start}.est .res{position:sticky;top:20px}}
+.qs{display:grid;gap:16px}
+.q{border:1px solid #2E2A26;background:#121110;padding:24px 22px}
+.qh{display:flex;gap:14px;align-items:baseline}
+.qn{font-family:"Cormorant Garamond",serif;font-size:30px;line-height:1;color:#C4A672}
+.q h3{font-family:"Noto Serif KR",serif;font-weight:400;font-size:18px;margin:0}
+.q .hint{margin:6px 0 18px;color:#A9A196;font-size:14px}
+.bigsz{font-family:"Cormorant Garamond",serif;font-size:56px;line-height:1}
+.bigsz .u{font-family:"Noto Serif KR",serif;font-size:18px;margin-left:6px;color:#A9A196}
+#e-range{width:100%;accent-color:#C4A672;margin:14px 0 0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chip{background:none;border:1px solid #3A352F;color:#F4F0E8;padding:8px 16px;font:inherit;font-size:14px;cursor:pointer}
+.chip[aria-pressed=true]{border-color:#C4A672;color:#C4A672}
+.tg{width:56px;height:32px;border-radius:999px;border:1px solid #4A443C;background:#2A2622;position:relative;cursor:pointer;padding:0}
+.tg i{position:absolute;top:3px;left:3px;width:24px;height:24px;border-radius:50%;background:#A9A196;transition:transform .2s}
+.tg[aria-checked=true]{background:#C4A672;border-color:#C4A672}
+.tg[aria-checked=true] i{transform:translateX(24px);background:#0B0B0B}
+.stp{display:flex;align-items:center;gap:18px;font-size:18px}
+.stp button{width:44px;height:44px;border:1px solid #3A352F;background:none;color:#F4F0E8;font-size:22px;cursor:pointer}
+.stp span{min-width:56px;text-align:center}
+.grades{display:grid;gap:10px}
+.grade{text-align:left;border:1px solid #3A352F;background:none;color:inherit;padding:16px 18px;font:inherit;cursor:pointer}
+.grade b{display:block;font-family:"Noto Serif KR",serif;font-weight:500;margin-bottom:2px}
+.grade span{color:#A9A196;font-size:14px}
+.grade[aria-pressed=true]{border-color:#C4A672;background:#1A1713}
+.res{background:#F7F3EC;color:#1B1A19;padding:28px 24px}
+.res .lbl{margin:0;font-size:13px;color:#746C63}
+.res .price{font-family:"Noto Serif KR",serif;font-weight:400;font-size:clamp(23px,6.2vw,30px);line-height:1.45;margin:8px 0 20px}
+.res dl{display:grid;grid-template-columns:auto 1fr;gap:8px 20px;margin:0 0 22px;font-size:15px}
+.res dt{color:#746C63}.res dd{margin:0}
+.res ul{margin:8px 0 20px;padding-left:18px;font-size:14px;color:#1B1A19}
+.res .fine{font-size:13px;color:#746C63;margin:0 0 22px}
+.res .btns{justify-content:flex-start}
+.res .btn{border-color:#1B1A19;color:#1B1A19}.res .btn.primary{background:#1B1A19;color:#fff}
+.res .btn.ghost{border-color:#A8895C}
+.rs{margin-top:16px;background:none;border:0;color:#746C63;font:inherit;font-size:14px;text-decoration:underline;cursor:pointer;padding:0}
+@media (prefers-reduced-motion: reduce){.tg i{transition:none}}
+/* 하단: 검정 로고 면 */
+footer{background:var(--black);color:#fff;text-align:center;padding:64px 0 130px}
+footer .lockup .mk{font-size:84px}
+footer .lockup .nm{font-size:17px;margin-top:10px}
+footer .lockup .sb{color:#A9A196}
+footer .lockup .sb i{background:#A9A196}
+footer small{display:block;margin-top:36px;color:#8E877D;font-size:12px;letter-spacing:.06em}
+
+.callbar{position:fixed;left:0;right:0;bottom:0;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));background:var(--bg);border-top:1px solid var(--line);display:flex;gap:10px;z-index:5}
+.callbar a{flex:1;text-align:center;padding:14px 0;text-decoration:none;font-weight:400;letter-spacing:.06em;border:1px solid var(--btn);font-size:15px}
+.callbar .p{background:var(--btn);color:var(--btn-ink)}
+.callbar .g{border-color:var(--gold)}
+@media(min-width:900px){.callbar{display:none}footer{padding-bottom:56px}}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#" aria-label="올덴디자인 OLDEN INTERIOR"><span class="mk">O</span><span class="wm">OLDEN INTERIOR</span></a>
+    <div class="hr"><a class="tel" href="tel:010-4871-2199">전화 상담</a></div>
+  </div>
+</header>
+
+<main>
+  <div class="hero">
+    <div class="wrap">
+      <div class="lockup" role="img" aria-label="OLDEN INTERIOR, INTERIOR DESIGN">
+        <span class="mk">O</span>
+        <span class="nm">OLDEN INTERIOR</span>
+        <span class="sb"><i></i>INTERIOR DESIGN<i></i></span>
+      </div>
+      <h1>사는 사람의 하루에<br>맞춰 짓는 공간</h1>
+      <p>올덴디자인은 집과 매장의 인테리어를 설계하고 시공합니다. 취향보다 먼저 생활 방식을 듣고, 오래 지내도 질리지 않는 공간을 만듭니다.</p>
+      <div class="btns">
+        <a class="btn primary" href="tel:010-4871-2199">전화로 상담하기</a>
+        <a class="btn ghost" href="sms:010-4871-2199">문자로 상담하기</a>
+      </div>
+    </div>
+  </div>
+
+  <section id="about" class="s-white">
+    <div class="wrap">
+      <h2>올덴디자인은 이런 회사입니다</h2>
+      <p class="lead">설계부터 시공, 마감 후 관리까지 한 팀이 이어서 맡습니다. 도면에서 약속한 것이 현장에서 그대로 만들어지도록 진행 상황을 고객께 계속 공유합니다.</p>
+    </div>
+  </section>
+
+  <section id="service" class="s-ivory">
+    <div class="wrap">
+      <h2>진행하는 공사</h2>
+      <div class="services">
+        <div><h3>주거 공간</h3><p>아파트, 빌라, 주택의 전체 리모델링과 구조 변경. 가족 구성과 생활 동선에 맞춰 설계합니다.</p></div>
+        <div><h3>상업 공간</h3><p>카페, 사무실, 매장 인테리어. 영업 방식과 고객 동선을 고려해 공간을 구성합니다.</p></div>
+        <div><h3>부분 시공</h3><p>주방, 욕실, 도배·바닥, 조명 교체처럼 필요한 부분만 골라서 진행할 수 있습니다.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="works" class="s-white" hidden>
+    <div class="wrap">
+      <h2>시공 사례</h2>
+      <p class="lead">올덴디자인이 진행한 공간입니다. 사진을 누르면 자세히 보실 수 있습니다.</p>
+      <div id="case-grid" class="cases"></div>
+      
+    </div>
+  </section>
+
+  <section id="process" class="s-ivory">
+    <div class="wrap">
+      <h2>상담부터 완공까지</h2>
+      <ol class="steps">
+        <li><b>상담</b><span>전화나 문자로 공간 위치, 평수, 예산, 원하는 분위기를 알려 주세요.</span></li>
+        <li><b>현장 실측</b><span>직접 방문해 치수와 설비 상태를 확인합니다.</span></li>
+        <li><b>설계·견적</b><span>도면과 자재 구성을 보여 드리고, 항목별 견적서를 드립니다.</span></li>
+        <li><b>계약·시공</b><span>일정에 맞춰 공사하며 진행 사항을 공유합니다.</span></li>
+        <li><b>완공·사후 관리</b><span>마감 점검 후 인도하고, 이후 생기는 문제를 확인해 처리합니다.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="contact" class="s-sand contact">
+    <div class="wrap">
+      <h2>상담 문의</h2>
+      <p class="lead">공사 규모와 관계없이 편하게 연락 주세요. 현재 상황을 간단히 알려 주시면 더 정확히 안내해 드립니다.</p>
+      <dl>
+        <dt>대표 번호</dt><dd><a href="tel:010-4871-2199">010-4871-2199</a></dd>
+        <dt>문의 번호</dt><dd>010-2004-4995</dd>
+        <dt>사무실</dt><dd>경기도 고양시 내유길 115</dd>
+      </dl>
+      <div class="btns">
+        <a class="btn primary" href="tel:010-4871-2199">전화로 상담하기</a>
+        <a class="btn ghost" href="sms:010-4871-2199">문자로 상담하기</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div id="viewer" class="viewer" hidden role="dialog" aria-modal="true" aria-label="시공 사례 사진">
+  <button type="button" id="viewer-close" class="vclose">닫기</button>
+  <div id="viewer-body" class="vbody"></div>
+</div>
+
+<script type="application/json" id="cases-data">[{"id":"1797400265894","title":"욕실 시공사례","desc":"","images":["f067893c9db1082a4b85d29d150f9d25","a187c0ffb6068741d677eeb2ad78bf2c","ec3f6b79bc884e8923d71c049dda61ad","0ac09540f45a84cbf461df08b7083970","dd7e851d9851814dd9605637ed9f01ec"]},{"id":"1797399947707","title":"고양 후곡마을 9단지 전체리모델링","desc":"","images":["9b5bcc5f5186033a818cfb5150592f6f","77959267afbe027682765b5b8968f84b","5567d59e7d19fb726948b9040ed1f708","2ff829832530cb5a44972ec25fc5176d","44899d2f2123b8d5ff89f46dd805241f","5900e035692bf455bb1d90d84bb66c49","5db0deac5454683affe45e9da35f9513"]},{"id":"1797399867400","title":"부천 32평 전체리모델링","desc":"","images":["458131dc68329c3117f0f2b310873215","ca2787cdec9f455d2eefb1b710631ef4","6f83f2340f87b0ad559ebf8568fb8677","8d95fbf80d53d7ddacfbdb1701d20d02","bde1aeba4b86393fef3df747ed1e6a57","f981bcbfd38c28be979f81a27435d44e","b137e0472564fcbd8f8491c61ef5b02f"]},{"id":"1797399702415","title":"고양 55평 전체리모델링","desc":"","images":["cd11034c93ea4294db2f8a4853f2e2ea","f80bf3dcefb155faf4982f7378298b49","9d479870587fd178cdc064cf850a600e","34906f18618eb3cf1f24ec8a55abce43","e00186a470f8a8307f6f25c5fce765f4","e44851de122c339c3b1cbff3b151d6f1","6cf81780b1d3f263b3c612e3ebe9cc6e","f2901b1de8f8e2ea9dd386ab5abf8971","b512323d807d411a8bd4a06bb2abd9e6","6393d531535523f7d1631a359a67b592"]}]</script>
+
+<footer>
+  <div class="wrap">
+    <div class="lockup" role="img" aria-label="OLDEN INTERIOR, INTERIOR DESIGN">
+      <span class="mk">O</span>
+      <span class="nm">OLDEN INTERIOR</span>
+      <span class="sb"><i></i>INTERIOR DESIGN<i></i></span>
+    </div>
+    <p class="biz">올덴디자인 · 사업자등록번호 195-48-01347<br>경기도 고양시 내유길 115 · 대표 010-4871-2199</p>
+    <small>© 올덴디자인. All rights reserved.</small>
+  </div>
+</footer>
+
+<nav class="callbar" aria-label="빠른 상담">
+  <a class="p" href="tel:010-4871-2199">전화 상담</a>
+  <a class="g" href="sms:010-4871-2199">문자 상담</a>
+</nav>
+<script>
+(function(){
+  var cases=[];
+  try{cases=JSON.parse(document.getElementById('cases-data').textContent)||[];}catch(e){}
+  var works=document.getElementById('works'),grid=document.getElementById('case-grid');
+  var viewer=document.getElementById('viewer'),vbody=document.getElementById('viewer-body');
+  function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e;}
+  function pic(id,alt){var i=document.createElement('img');i.src='img/'+encodeURIComponent(id)+'.jpg';i.alt=alt||'';i.loading='lazy';return i;}
+  function openCase(c){
+    vbody.textContent='';
+    vbody.appendChild(el('h3',null,c.title));
+    if(c.desc)vbody.appendChild(el('p',null,c.desc));
+    (c.images||[]).forEach(function(id){vbody.appendChild(pic(id,c.title));});
+    viewer.hidden=false;document.body.style.overflow='hidden';viewer.scrollTop=0;
+  }
+  function closeCase(){viewer.hidden=true;vbody.textContent='';document.body.style.overflow='';}
+  cases.forEach(function(c){
+    var card=el('article','case'),open=el('button','open'),th=el('div','thumb'),b=el('div','cbody');
+    open.type='button';
+    if(c.images&&c.images[0])th.appendChild(pic(c.images[0],c.title));
+    b.appendChild(el('h3',null,c.title));
+    if(c.desc)b.appendChild(el('p',null,c.desc));
+    open.appendChild(th);open.appendChild(b);
+    open.addEventListener('click',function(){openCase(c);});
+    card.appendChild(open);grid.appendChild(card);
+  });
+  works.hidden=!cases.length;
+  document.getElementById('viewer-close').addEventListener('click',closeCase);
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!viewer.hidden)closeCase();});
+})();
+</script>
+</body>
+</html>
