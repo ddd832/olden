@@ -288,7 +288,7 @@ footer small{display:block;margin-top:36px;color:#8E877D;font-size:12px;letter-s
   var works=document.getElementById('works'),grid=document.getElementById('case-grid');
   var viewer=document.getElementById('viewer'),vbody=document.getElementById('viewer-body');
   function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e;}
-  function pic(id,alt){var i=document.createElement('img');i.src='img/'+encodeURIComponent(id)+'.jpg';i.alt=alt||'';i.loading='lazy';return i;}
+  function pic(id,alt){var i=document.createElement('img');i.src=encodeURIComponent(id)+'.jpg';i.alt=alt||'';i.loading='lazy';return i;}
   function openCase(c){
     vbody.textContent='';
     vbody.appendChild(el('h3',null,c.title));
